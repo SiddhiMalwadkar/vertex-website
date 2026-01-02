@@ -1,4 +1,4 @@
-# Vertex – IT Services Website
+# Vertex
 
 ## Overview
 
