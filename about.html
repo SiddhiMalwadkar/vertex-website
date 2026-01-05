@@ -5,6 +5,7 @@
     <title>Vertex – Our Vision</title>
     <link rel="stylesheet" href="about.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
@@ -18,8 +19,8 @@
 
 
   <nav class="nav">
-    <a href="index.html" class="active">Home</a>
-    <a href="about.html">About</a>
+    <a href="index.html" >Home</a>
+    <a href="about.html" class="active">About</a>
     <a href="services.html">Services</a>
 
     <div class="dropdown">
@@ -69,6 +70,34 @@
 
   </div>
 </section>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const counters = document.querySelectorAll('.achievement-card p');
+
+  counters.forEach(counter => {
+    const target = parseInt(counter.innerText.replace('+', ''));
+    let current = 0;
+    const speed = 30; // smaller = faster
+
+    counter.innerText = '0+';
+
+    const updateCounter = () => {
+      if (current < target) {
+        current += Math.ceil(target / 100);
+        if (current > target) current = target;
+        counter.innerText = current + '+';
+        setTimeout(updateCounter, speed);
+      } else {
+        counter.innerText = target + '+';
+      }
+    };
+
+    updateCounter();
+  });
+
+});
+</script>
 
 <body>
 

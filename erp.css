@@ -1,4 +1,7 @@
-
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px; 
+}
 .header {
   display: flex;
   align-items: center;
@@ -101,285 +104,114 @@
 }
 
  
-.hero-slider {
-    position: relative;
-    height: calc(100vh - 70px);
-    width: 100%;
-    overflow: hidden;
+/* ===== ERP PAGE ===== */
+
+.erp-wrapper {
+  background: #f7f9fc;
+  padding: 90px 8%;
 }
 
-
-.slide {
-    position: absolute;
-    inset: 0;
-    background-size: cover;
-    background-position: center;
-    opacity: 0;
-    transform: scale(1.05);
-    transition: opacity 1.2s ease-in-out, transform 6s ease;
-}
-
-
-.slide.active {
-    opacity: 1;
-    transform: scale(1);
-    z-index: 1;
-}
-
-.overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-}
-
-
-.content {
-    position: relative;
-    z-index: 2;
-    height: 100%;
-    max-width: 800px;
-    margin: auto;
-    padding: 0 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: #ffffff;
-}
-
-.content h1 {
-    font-size: 42px;
-    font-weight: 700;
-    margin-bottom: 15px;
-    letter-spacing: 1px;
-}
-
-.content p {
-    font-size: 16px;
-    line-height: 1.7;
-    margin-bottom: 28px;
-    max-width: 620px;
-}
-
- 
-.btn {
-    display: inline-block;
-    padding: 13px 34px;
-    border-radius: 30px;
-    background: linear-gradient(45deg, #ff5f6d, #ffc371);
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 0.5px;
-    transition: 0.3s ease;
-}
-
-.btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
-}
-
-
-@media (max-width: 768px) {
-
-    .header {
-        padding: 0 20px;
-    }
-
-    .nav a {
-        margin-left: 14px;
-        font-size: 14px;
-    }
-
-    .content h1 {
-        font-size: 30px;
-    }
-
-    .content p {
-        font-size: 14px;
-    }
-
-    .btn {
-        padding: 11px 26px;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .nav {
-        display: none;  
-    }
-
-    .content h1 {
-        font-size: 26px;
-    }
-
-    .content p {
-        font-size: 13px;
-    }
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-
-body {
-  font-family: "Inter", "Segoe UI", sans-serif;
-  background: #f5f7fb;
-  color: #1f2937;
-}
-
-.erp-hero {
-  text-align: center;
-  padding: 90px 20px 40px;
-}
-
-.erp-hero h1 {
-  font-size: 40px;
-  font-weight: 600;
-  color: #0f172a;
-}
-
-.hero-line {
-  display: inline-block;
-  width: 90px;
-  height: 4px;
-  background: #2563eb;
-  margin-top: 14px;
-  border-radius: 10px;
-}
-
- INTRO */
-.erp-intro {
-  padding: 60px 20px;
-}
-
-.intro-grid {
-  max-width: 1200px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 70px;
-  align-items: center;
-}
-
-.accent-bar {
-  width: 6px;
-  height: 60px;
-  background: #2563eb;
-  margin-bottom: 18px;
-}
-
-.intro-text p {
-  font-size: 18px;
-  line-height: 1.8;
-  font-weight: 500;
-  color: #0f172a;
-}
-
-
-.intro-image img {
-  width: 100%;
-  border-radius: 22px;
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
-}
-
-
-.erp-content {
-  padding: 80px 20px 120px;
-}
-
-.content-wrapper {
-  max-width: 1200px;
-  margin: auto;
+/* FORCE SIDE-BY-SIDE ALWAYS */
+.erp-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 50px;
+  gap: 70px;
+  align-items: center;
+  margin-bottom: 120px;
 }
 
- 
-.content-block {
+/* TEXT */
+.erp-text {
   background: #ffffff;
   padding: 45px;
-  border-radius: 20px;
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+  border-radius: 22px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.08);
 }
 
-.content-block h2 {
-  font-size: 24px;
-  font-weight: 600;
+.erp-text.hero {
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+
+.erp-text h1 {
+  font-size: 42px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.erp-text h2 {
+  font-size: 28px;
   margin-bottom: 18px;
   color: #0f172a;
 }
 
- ERP LIST */
-.erp-list {
+.erp-text p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* LISTS */
+.erp-text ul {
   list-style: none;
   padding-left: 0;
 }
 
-.erp-list > li {
-  position: relative;
-  padding-left: 28px;
-  margin-bottom: 14px;
+.erp-text ul li {
   font-size: 16px;
-  line-height: 1.7;
-  color: #475569;
+  padding: 10px 0;
+  padding-left: 28px;
+  position: relative;
+  color: #374151;
 }
 
-.erp-list > li::before {
+.erp-text ul li::before {
   content: "✔";
   position: absolute;
   left: 0;
-  top: 2px;
   color: #2563eb;
   font-weight: bold;
 }
 
-
-.erp-sublist {
-  margin-top: 8px;
-  margin-left: 10px;
-  list-style: none;
+/* IMAGE */
+.erp-img img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 22px 45px rgba(0,0,0,0.14);
 }
 
-.erp-sublist li {
-  position: relative;
-  padding-left: 22px;
-  margin-bottom: 6px;
-  font-size: 15px;
-  color: #334155;
+/* LINE */
+.erp-line {
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #2563eb;
+  margin: 18px 0 26px;
 }
 
-.erp-sublist li::before {
-  content: "•";
-  position: absolute;
-  left: 0;
-  top: 0;
-  color: #2563eb;
-  font-size: 18px;
-}
-
-
-@media (max-width: 900px) {
-  .intro-grid,
-  .content-wrapper {
-    grid-template-columns: 1fr;
+/* RESPONSIVE – STILL SIDE BY SIDE */
+@media (max-width: 768px) {
+  .erp-row {
+    grid-template-columns: 1fr 1fr; /* 🔒 NO STACKING */
+    gap: 30px;
   }
 
-  .erp-hero h1 {
+  .erp-img img {
+    height: 230px;
+  }
+
+  .erp-text {
+    padding: 28px;
+  }
+
+  .erp-text h1 {
     font-size: 32px;
   }
-
-  .content-block {
-    padding: 30px;
-  }
 }
+
 
 
 .footer {
@@ -499,4 +331,46 @@ body {
 
 .footer-links li a:hover {
   color: #ffd400;
+}
+
+/* ============================= */
+/* MOBILE HEADER FIX    */
+/* ============================= */
+
+@media (max-width: 767px) {
+
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 16px;
+  }
+
+  .logo img {
+    height: 42px;
+    margin-bottom: 10px;
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav a {
+    padding: 8px 0;
+    display: block;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    background: #004a99;
+    margin-top: 6px;
+  }
+
+  .linkedin {
+    margin-top: 6px;
+  }
 }

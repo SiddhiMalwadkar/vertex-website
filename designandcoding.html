@@ -5,71 +5,96 @@
     <title>Vertex – Our Vision</title>
     <link rel="stylesheet" href="designandcoding.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 
+<body>
 <header class="header">
   <div class="logo">
   <a href="index.html">
     <img src="assests/vertex.jpg" alt="Vertex Logo">
   </a>
 </div>
-    <nav class="nav">
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a href="domains.html">Domains</a>
-        <a href="contact.html">Contact</a>
-        <a href="https://www.linkedin.com/company/vertex-it-software/" class="linkedin">in</a>
-    </nav>
+  <nav class="nav">
+    <a href="index.html" >Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html" class="active">Services</a>
+    <div class="dropdown">
+      <div class="dropbtn">Domains ▾</div>
+      <div class="dropdown-content">
+        <a href="electronicsandcommunication.html">Electronics & Communication</a>
+        <a href="webdevelopment.html">Web Development</a>
+        <a href="ecommerce.html">E-Commerce Solutions</a>
+        <a href="erp.html">Enterprise Resource Planning</a>
+      </div>
+    </div>
+
+    <a href="contact.html">Contact</a>
+    <a href="https://www.linkedin.com/company/vertex-it-software/" class="linkedin">in</a>
+  </nav>
+
 </header>
-<section class="service-section">
 
-  <div class="service-wrapper">
+<!-- MODERN TECHNOLOGY SECTION -->
+<section class="modern-tech">
 
-
-    <div class="service-left">
-
-      <div class="service-card">
-        <h3>Design & Coding</h3>
-        <p>
-          Our experienced designers create unique website interfaces
-          that are easy to navigate and conform to the latest W3C standards.
-        </p>
-      </div>
-
-      <div class="service-card active">
-        <h3>Web Application</h3>
-        <p>
-          Kumar IT Solutions specializes in developing web applications
-          that run on any browser, ensuring a seamless experience for users.
-        </p>
-      </div>
-
+  <!-- BLOCK 1 -->
+  <div class="tech-row">
+    <div class="tech-img">
+      <img src="assests/web.avif" alt="Design & Coding">
     </div>
-
-    <div class="service-right">
-
-      <div class="image-box">
-        <img src="assests/design&code.jpg" alt="Web Application Development">
-      </div>
-
-      <div class="content-box">
-        <h2>Web Application</h2>
-        <p>
-          Web applications can be as simple as a guest sign-in book or as complex
-          as a full-fledged word processor. They eliminate the need for
-          platform-specific client apps and ensure accessibility from any browser,
-          whether on Windows, Mac, or mobile devices.
-        </p>
-      </div>
-
+    <div class="tech-info">
+      <h2>Design & Coding</h2>
+      <p>
+       Our experienced designers and developers craft visually stunning, intuitive interfaces that follow modern UI/UX principles and international web standards. We bridge the gap between complex technology and meaningful user experiences by aligning our technical expertise with your specific business goals. Through a collaborative, transparent development process, we ensure the final product not only looks exceptional but functions flawlessly across all devices and platforms.
+      </p>
     </div>
+  </div>
 
+  <!-- BLOCK 2 -->
+  <div class="tech-row reverse">
+    <div class="tech-img">
+      <img src="assests/c1.jpg" alt="Web Application">
+    </div>
+    <div class="tech-info">
+      <h2>Web Application</h2>
+      <p>
+        We develop secure, scalable web applications that run seamlessly across all browsers and devices without platform limitations. Our solutions are engineered to evolve alongside your business, transforming complex workflows into intuitive digital experiences. By prioritizing high performance and robust architecture, we ensure your platform remains fast, reliable, and ready to capture new market opportunities.
+      </p>
+    </div>
+  </div>
+
+  <!-- BLOCK 3 -->
+  <div class="tech-row">
+    <div class="tech-img">
+      <img src="assests/c2.jpg" alt="Custom Solutions">
+    </div>
+    <div class="tech-info">
+      <h2>Custom Solutions</h2>
+      <p>
+        Every business is unique. Our custom-built solutions are designed to align perfectly with your workflows and long-term growth goals. We view ourselves as an extension of your team, engaging in a collaborative discovery process to ensure every feature serves a purpose. From initial concept to final deployment, we focus on creating intuitive tools that empower your people and simplify complex tasks.
+      </p>
+    </div>
+  </div>
+
+  <!-- BLOCK 4 -->
+  <div class="tech-row reverse">
+    <div class="tech-img">
+      <img src="assests/cloud.jpg" alt="Cloud & Deployment">
+    </div>
+    <div class="tech-info">
+      <h2>Cloud & Deployment</h2>
+      <p>
+        Our deployment strategy centers on high-performance, secure cloud infrastructure designed for 99.9% reliability. We specialize in cost-optimized architecture, ensuring you only pay for the resources you need while maintaining the ability to scale instantly during traffic spikes. Through containerization and microservices orchestration, we minimize downtime and provide a frictionless experience for your end-users, allowing your team to focus on innovation rather than infrastructure management.
+      </p>
+    </div>
   </div>
 
 </section>
+
+
 
 
 <footer class="footer">

@@ -1,4 +1,7 @@
-
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px; 
+}
 .header {
   display: flex;
   align-items: center;
@@ -208,6 +211,111 @@ body {
 .success-msg.error {
   color: #dc3545; /* red */
 }
+/* FULL WIDTH CTA */
+.contact-cta-section {
+  width: 100%;
+  background: linear-gradient(90deg, #0056b3, #003d80);
+  padding: 80px 20px;
+}
+
+/* CENTERED CONTENT */
+.cta-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  color: #ffffff;
+}
+
+.cta-inner h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.cta-inner p {
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+/* BUTTON */
+.cta-btn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: #ffd400;
+  color: #003d80;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .cta-inner h2 {
+    font-size: 26px;
+  }
+
+  .cta-inner p {
+    font-size: 15px;
+  }
+}
+
+.why-vertex-section {
+  max-width: 900px;
+  margin: 0 auto 80px;
+  padding: 50px 25px;
+  background: #ffffff;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.why-vertex-section h2 {
+  font-size: 30px;
+  color: #003d80;
+  margin-bottom: 30px;
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.why-list li {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+  position: relative;
+  padding-left: 28px;
+  text-align: left;
+}
+
+.why-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #0056b3;
+  font-weight: bold;
+}
+@media (max-width: 767px) {
+  .contact-cta-section h2,
+  .why-vertex-section h2 {
+    font-size: 24px;
+  }
+
+  .contact-cta-section p,
+  .why-list li {
+    font-size: 15px;
+  }
+}
 
 
 .map-section iframe {
@@ -334,4 +442,44 @@ body {
 
 .footer-links li a:hover {
   color: #ffd400;
+}
+
+
+
+@media (max-width: 767px) {
+
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 16px;
+  }
+
+  .logo img {
+    height: 42px;
+    margin-bottom: 10px;
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav a {
+    padding: 8px 0;
+    display: block;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    background: #004a99;
+    margin-top: 6px;
+  }
+
+  .linkedin {
+    margin-top: 6px;
+  }
 }
